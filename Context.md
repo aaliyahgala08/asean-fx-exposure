@@ -17,7 +17,7 @@ A hypothetical multinational earns revenue in local currency and buys about $10M
 3. If the firm budgeted at each year's opening exchange rate, how far did costs drift, and where was the budget least predictable?
 4. What would a further 5%, 10% or 15% rise in the dollar do, compared with what has actually happened?
 
-## Run it
+##
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
@@ -50,7 +50,7 @@ Charts are written to `outputs/figures/` on every run.
 ![Procurement budget deviations](outputs/figures/05_procurement_budget_deviation.png)
 ![Stress-test scenarios](outputs/figures/06_fx_stress_scenarios.png)
 
-## Method in one minute
+##
 
 | Step | What it does |
 | --- | --- |
