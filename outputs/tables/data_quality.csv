@@ -1,0 +1,7 @@
+currency,country,source_used,fallback_used,retrieved_at,first_date,last_date,observations_raw,observations_final,dropped_by_calendar,filled_days,longest_gap_calendar_days,large_moves_flagged
+IDR,Indonesia,ECB,False,2026-12-14T19:10:16.833742+00:00,2018-01-02,2026-12-14,2292,2234,58,0,5,0
+MYR,Malaysia,ECB,False,2026-12-14T19:10:16.833742+00:00,2018-01-02,2026-12-14,2292,2234,58,0,5,0
+PHP,Philippines,ECB,False,2026-12-14T19:10:16.833742+00:00,2018-01-02,2026-12-14,2292,2234,58,0,5,0
+SGD,Singapore,ECB,False,2026-12-14T19:10:16.833742+00:00,2018-01-02,2026-12-14,2292,2234,58,0,5,0
+THB,Thailand,ECB,False,2026-12-14T19:10:16.833742+00:00,2018-01-02,2026-12-14,2292,2234,58,0,5,0
+VND,Vietnam,MAS,False,2026-12-14T19:10:16.833742+00:00,2018-01-02,2026-12-14,2248,2234,14,0,5,0

@@ -1,0 +1,5 @@
+window_key,window,start,end,n_days,average_local_change_pct,mean_pairwise_corr,full_sample_mean_corr,average_vol_pct
+em_selloff_2018,2018 emerging-market sell-off,2018-04-16,2018-09-28,115,-4.71207,0.313847,0.397271,4.17564
+covid_dollar_squeeze_2020,COVID-19 dollar funding squeeze (Mar 2020),2020-02-24,2020-03-31,27,-4.28115,0.399178,0.397271,9.85187
+fed_tightening_2022,Fed tightening and dollar surge (2022),2022-03-16,2022-09-30,136,-7.80247,0.372138,0.397271,4.82748
+us_tariffs_2025,US 'Liberation Day' tariff announcement (Apr 2025),2025-04-02,2025-04-30,19,1.61116,0.449974,0.397271,6.70696

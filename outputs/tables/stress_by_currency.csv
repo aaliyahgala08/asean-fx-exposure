@@ -1,0 +1,25 @@
+window_key,window,currency,n_days,local_change_pct,regional_factor_pct,regional_component_pct,country_specific_pct,annualised_vol_pct,worst_day_pct
+em_selloff_2018,2018 emerging-market sell-off,IDR,115,-7.71037,-4.12122,-4.62849,-3.23145,5.35412,-1.02998
+em_selloff_2018,2018 emerging-market sell-off,MYR,115,-6.3621,-4.39893,-3.56518,-2.90032,4.13665,-0.779421
+em_selloff_2018,2018 emerging-market sell-off,PHP,115,-4.0337,-4.86741,-3.67563,-0.371732,4.14318,-0.78605
+em_selloff_2018,2018 emerging-market sell-off,SGD,115,-4.12921,-4.84846,-4.38193,0.264303,4.5209,-1.08873
+em_selloff_2018,2018 emerging-market sell-off,THB,115,-3.70943,-4.93157,-6.34323,2.81219,5.17788,-1.62179
+em_selloff_2018,2018 emerging-market sell-off,VND,115,-2.32758,-5.20211,-0.533455,-1.80374,1.72115,-0.838746
+covid_dollar_squeeze_2020,COVID-19 dollar funding squeeze (Mar 2020),IDR,27,-15.6039,-2.02334,-2.27546,-13.6388,22.6646,-3.92157
+covid_dollar_squeeze_2020,COVID-19 dollar funding squeeze (Mar 2020),MYR,27,-2.92824,-4.7273,-3.83256,0.940361,9.86909,-1.13611
+covid_dollar_squeeze_2020,COVID-19 dollar funding squeeze (Mar 2020),PHP,27,-0.215729,-5.251,-3.96727,3.90652,8.30466,-1.56634
+covid_dollar_squeeze_2020,COVID-19 dollar funding squeeze (Mar 2020),SGD,27,-1.82213,-4.94295,-4.46754,2.76912,8.08482,-1.08278
+covid_dollar_squeeze_2020,COVID-19 dollar funding squeeze (Mar 2020),THB,27,-3.53766,-4.60722,-5.92896,2.54201,7.90273,-1.45917
+covid_dollar_squeeze_2020,COVID-19 dollar funding squeeze (Mar 2020),VND,27,-1.57924,-4.98991,-0.511185,-1.07354,2.28528,-0.393583
+fed_tightening_2022,Fed tightening and dollar surge (2022),IDR,136,-6.25041,-8.16131,-9.14159,3.18207,5.2093,-1.05392
+fed_tightening_2022,Fed tightening and dollar surge (2022),MYR,136,-9.27324,-7.55734,-6.14447,-3.33359,3.29447,-0.786127
+fed_tightening_2022,Fed tightening and dollar surge (2022),PHP,136,-10.9076,-7.22062,-5.46942,-5.75286,5.9377,-0.991031
+fed_tightening_2022,Fed tightening and dollar surge (2022),SGD,136,-5.0268,-8.39919,-7.60491,2.7903,5.19709,-0.900044
+fed_tightening_2022,Fed tightening and dollar surge (2022),THB,136,-11.2641,-7.14621,-9.16058,-2.31561,7.84999,-1.30824
+fed_tightening_2022,Fed tightening and dollar surge (2022),VND,136,-4.09266,-8.57833,-0.893951,-3.22756,1.47634,-0.418901
+us_tariffs_2025,US 'Liberation Day' tariff announcement (Apr 2025),IDR,19,0.740072,1.77199,1.99756,-1.23286,7.44903,-1.43885
+us_tariffs_2025,US 'Liberation Day' tariff announcement (Apr 2025),MYR,19,2.83893,1.35314,1.09054,1.72954,6.93877,-0.959821
+us_tariffs_2025,US 'Liberation Day' tariff announcement (Apr 2025),PHP,19,2.52922,1.4143,1.05957,1.45424,3.86362,-0.358122
+us_tariffs_2025,US 'Liberation Day' tariff announcement (Apr 2025),SGD,19,2.81669,1.35753,1.22312,1.57431,6.58069,-0.564426
+us_tariffs_2025,US 'Liberation Day' tariff announcement (Apr 2025),THB,19,2.19928,1.4797,1.92159,0.272455,9.9787,-0.956245
+us_tariffs_2025,US 'Liberation Day' tariff announcement (Apr 2025),VND,19,-1.45724,2.22186,0.220264,-1.67382,5.43096,-0.650885

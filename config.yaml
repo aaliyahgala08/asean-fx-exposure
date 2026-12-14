@@ -1,0 +1,112 @@
+# Configuration for the ASEAN FX exposure pipeline.
+# Every assumption that changes a number lives in this file.
+# Relative paths are resolved against the folder that contains this file.
+
+data:
+  base_url: "https://api.frankfurter.dev/v2"
+  start_date: "2018-01-01"
+  end_date: null            # null = latest available observation
+  cache_dir: "data/raw"
+  cache_ttl_hours: 24       # only the current year's download expires; past years are final
+  request_timeout_seconds: 30
+  max_retries: 4
+  backoff_seconds: 1.5
+
+  # Quotation convention of every series after download: local currency units per 1 USD.
+  # provider: ECB, MAS or BLEND (BLEND = the API's default mix of central-bank sources).
+  # fallback_provider is only used if the primary provider returns nothing for that currency.
+  # quote_convention: local_per_usd (default) or usd_per_local (the loader inverts it).
+  currencies:
+    IDR: {country: Indonesia,   provider: ECB}
+    MYR: {country: Malaysia,    provider: ECB}
+    PHP: {country: Philippines, provider: ECB}
+    SGD: {country: Singapore,   provider: ECB}
+    THB: {country: Thailand,    provider: ECB}
+    VND: {country: Vietnam,     provider: MAS, fallback_provider: BLEND}
+
+cleaning:
+  # intersection: keep only weekdays on which every currency has a fresh observation.
+  # union_ffill:  keep every weekday seen in any series and carry values forward (max_ffill_days).
+  calendar: intersection
+  max_ffill_days: 3
+  max_abs_daily_log_move: 0.05   # larger one-day moves are flagged in the quality table (not dropped)
+  min_observations: 250
+
+analysis:
+  trading_days_per_year: 252
+  volatility_window: 30
+  # Optional weights for the regional benchmark. null = equal weights.
+  # Example: {IDR: 0.3, MYR: 0.1, PHP: 0.1, SGD: 0.2, THB: 0.2, VND: 0.1}
+  benchmark_weights: null
+  residual_z_threshold: 4.0      # |residual| / robust sigma needed to flag a day
+  episode_gap_days: 7            # flagged days closer than this are one episode
+  robustness_horizon_days: 5     # also report correlations of non-overlapping returns over this many observations
+
+exposure:
+  annual_usd_procurement: 10000000   # per market, per year
+  installments_per_year: 12          # equal installments; 12 = monthly
+  payment_timing: first              # first or last observed business day of the payment month
+  shocks: [0.05, 0.10, 0.15]         # hypothetical extra rise in the local-currency price of USD
+
+# Stress windows. Boundaries are analyst-chosen brackets around episodes described by the
+# cited sources; the sources describe the episodes, they do not define exact start/end days.
+stress_periods:
+  - key: em_selloff_2018
+    label: "2018 emerging-market sell-off"
+    start: "2018-04-16"
+    end: "2018-09-28"
+    context: >-
+      US bond yields and the dollar rose from mid-April 2018 and capital retreated from
+      emerging markets; the Argentina and Turkey currency crises peaked in August and September.
+    sources:
+      - title: "Policy Center for the New South: Argentina, Turkey and the May Storm in Emerging Markets (6 Jun 2018)"
+        url: "https://www.policycenter.ma/index.php/opinion/argentina-turkey-and-may-storm-emerging-markets"
+      - title: "Bruegel: Is this time different? Reflections on recent emerging-market turbulence"
+        url: "https://bruegel.org/blog-post/time-different-reflections-recent-emerging-market-turbulence"
+  - key: covid_dollar_squeeze_2020
+    label: "COVID-19 dollar funding squeeze (Mar 2020)"
+    start: "2020-02-24"
+    end: "2020-03-31"
+    context: >-
+      US dollar funding tensions began around the end of February 2020, the dollar strengthened
+      sharply from the second week of March, and central banks enhanced swap lines on 15 and
+      19 March.
+    sources:
+      - title: "ECB Economic Bulletin 5/2020: US dollar funding tensions and central bank swap lines during the COVID-19 crisis"
+        url: "https://www.ecb.europa.eu/pub/economic-bulletin/focus/2020/html/ecb.ebbox202005_01~4a2c044d31.en.html"
+      - title: "CEPR VoxEU: The dollar and international capital flows in the COVID-19 crisis"
+        url: "https://cepr.org/article/covid-19-crisis-dollar-and-capital-flows"
+  - key: fed_tightening_2022
+    label: "Fed tightening and dollar surge (2022)"
+    start: "2022-03-16"
+    end: "2022-09-30"
+    context: >-
+      The Federal Reserve began raising rates on 16 March 2022; broad dollar indices reached
+      roughly two-decade highs, with the dollar index peaking in late September 2022.
+    sources:
+      - title: "Federal Reserve press release, 16 March 2022"
+        url: "https://federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm"
+      - title: "IMF Blog: How Countries Should Respond to the Strong Dollar (14 Oct 2022)"
+        url: "https://www.imf.org/en/blogs/articles/2022/10/14/how-countries-should-respond-to-the-strong-dollar"
+      - title: "Barchart: The Dollar Index Corrects"
+        url: "https://www.barchart.com/story/news/11683768/the-dollar-index-corrects"
+  - key: us_tariffs_2025
+    label: "US 'Liberation Day' tariff announcement (Apr 2025)"
+    start: "2025-04-02"
+    end: "2025-04-30"
+    context: >-
+      The US announced a 10% baseline tariff and higher country-specific reciprocal tariffs on
+      2 April 2025; on 9 April it announced a 90-day pause on most of them. Southeast Asian
+      economies faced some of the highest announced rates.
+    sources:
+      - title: "AMRO Analytical Note: Post-Liberation Day, Tariff Tantrum and Potential Risks (22 Apr 2025)"
+        url: "https://amro-asia.org/wp-content/uploads/2025/04/Analytical-Note_Liberation-day-and-financial-markets_final.pdf"
+      - title: "The Diplomat: Parsing ASEAN's Response to President Trump's Reciprocal Tariffs"
+        url: "https://thediplomat.com/2025/04/parsing-aseans-response-to-president-trumps-reciprocal-tariffs"
+
+output:
+  figures_dir: "outputs/figures"
+  tables_dir: "outputs/tables"
+  findings_path: "research/findings.md"
+  readme_path: "README.md"
+  figure_dpi: 200

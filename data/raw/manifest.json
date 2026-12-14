@@ -1,0 +1,218 @@
+{
+  "ecb/IDR-MYR-PHP-SGD-THB_2018-01-01_2018-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2018-01-01",
+      "providers": "ECB",
+      "quotes": "IDR,MYR,PHP,SGD,THB",
+      "to": "2018-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 1280,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "ecb/IDR-MYR-PHP-SGD-THB_2019-01-01_2019-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2019-01-01",
+      "providers": "ECB",
+      "quotes": "IDR,MYR,PHP,SGD,THB",
+      "to": "2019-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 1280,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "ecb/IDR-MYR-PHP-SGD-THB_2020-01-01_2020-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2020-01-01",
+      "providers": "ECB",
+      "quotes": "IDR,MYR,PHP,SGD,THB",
+      "to": "2020-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 1290,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "ecb/IDR-MYR-PHP-SGD-THB_2021-01-01_2021-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2021-01-01",
+      "providers": "ECB",
+      "quotes": "IDR,MYR,PHP,SGD,THB",
+      "to": "2021-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 1295,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "ecb/IDR-MYR-PHP-SGD-THB_2022-01-01_2022-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2022-01-01",
+      "providers": "ECB",
+      "quotes": "IDR,MYR,PHP,SGD,THB",
+      "to": "2022-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 1290,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "ecb/IDR-MYR-PHP-SGD-THB_2023-01-01_2023-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2023-01-01",
+      "providers": "ECB",
+      "quotes": "IDR,MYR,PHP,SGD,THB",
+      "to": "2023-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 1280,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "ecb/IDR-MYR-PHP-SGD-THB_2024-01-01_2024-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2024-01-01",
+      "providers": "ECB",
+      "quotes": "IDR,MYR,PHP,SGD,THB",
+      "to": "2024-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 1285,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "ecb/IDR-MYR-PHP-SGD-THB_2025-01-01_2025-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2025-01-01",
+      "providers": "ECB",
+      "quotes": "IDR,MYR,PHP,SGD,THB",
+      "to": "2025-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 1280,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "ecb/IDR-MYR-PHP-SGD-THB_2026-01-01_2026-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2026-01-01",
+      "providers": "ECB",
+      "quotes": "IDR,MYR,PHP,SGD,THB",
+      "to": "2026-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 1225,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "mas/VND_2018-01-01_2018-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2018-01-01",
+      "providers": "MAS",
+      "quotes": "VND",
+      "to": "2018-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 252,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "mas/VND_2019-01-01_2019-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2019-01-01",
+      "providers": "MAS",
+      "quotes": "VND",
+      "to": "2019-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 251,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "mas/VND_2020-01-01_2020-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2020-01-01",
+      "providers": "MAS",
+      "quotes": "VND",
+      "to": "2020-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 253,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "mas/VND_2021-01-01_2021-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2021-01-01",
+      "providers": "MAS",
+      "quotes": "VND",
+      "to": "2021-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 254,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "mas/VND_2022-01-01_2022-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2022-01-01",
+      "providers": "MAS",
+      "quotes": "VND",
+      "to": "2022-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 251,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "mas/VND_2023-01-01_2023-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2023-01-01",
+      "providers": "MAS",
+      "quotes": "VND",
+      "to": "2023-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 250,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "mas/VND_2024-01-01_2024-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2024-01-01",
+      "providers": "MAS",
+      "quotes": "VND",
+      "to": "2024-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 253,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "mas/VND_2025-01-01_2025-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2025-01-01",
+      "providers": "MAS",
+      "quotes": "VND",
+      "to": "2025-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 253,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  },
+  "mas/VND_2026-01-01_2026-12-31.csv": {
+    "params": {
+      "base": "USD",
+      "from": "2026-01-01",
+      "providers": "MAS",
+      "quotes": "VND",
+      "to": "2026-12-31"
+    },
+    "retrieved_at": "2026-12-14T19:10:16.833742+00:00",
+    "rows": 240,
+    "url": "https://api.frankfurter.dev/v2/rates"
+  }
+}

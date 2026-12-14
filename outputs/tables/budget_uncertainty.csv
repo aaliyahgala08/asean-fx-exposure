@@ -1,0 +1,7 @@
+rank_by_std,currency,country,installments,std_deviation_pct,mean_abs_deviation_pct,p95_abs_deviation_pct,worst_overrun_pct,worst_underrun_pct,mean_abs_annual_variance_pct,worst_annual_variance_pct
+1,THB,Thailand,108,4.86812,3.99082,10.5049,14.8025,-6.78733,3.59504,6.50039
+2,IDR,Indonesia,108,4.05465,3.50432,9.20598,20.1311,-5.74867,3.39859,5.35388
+3,PHP,Philippines,108,3.92913,3.04822,8.41443,15.3881,-5.2021,2.83971,6.03842
+4,MYR,Malaysia,108,3.83455,2.97786,7.29423,13.5291,-9.51657,2.19945,5.10685
+5,SGD,Singapore,108,2.42406,1.78636,5.46107,6.45592,-6.91423,1.42768,2.41973
+6,VND,Vietnam,108,1.86957,1.32178,4.38229,8.78106,-1.93902,1.27168,2.67994
